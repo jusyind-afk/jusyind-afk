@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="230" viewBox="0 0 1080 230">
+  <title>jusyind-afk / Python, retrieval and machine learning</title>
+  <defs>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1" fill="#48648e"/></pattern>
+  </defs>
+  <rect width="1080" height="230" rx="16" fill="#142955"/>
+  <rect x="600" width="480" height="230" fill="url(#grid)"/>
+  <g fill="#f4f7fb" font-family="monospace">
+    <text x="42" y="112" font-size="70" font-weight="bold" letter-spacing="-4">jusyind-afk</text>
+    <text x="48" y="164" font-size="20" fill="#9edfdc">Python / Retrieval / Machine learning</text>
+  </g>
+  <g fill="none" stroke-width="8" stroke-linecap="round">
+    <path stroke="#91dedc" d="M628 39h82m22 0h24m-100 22h44m26 0h43M681 83h92m26 0h10m-97 22h24m27 0h51m41 22h66m-22 22h51m-82 22h74m-9 22h83"/>
+    <path stroke="#ff936c" d="M749 127h85m-53 22h89m91 0h35M795 171h53m22 22h31"/>
+  </g>
+</svg>
