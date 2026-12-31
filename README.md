@@ -8,8 +8,9 @@ I'm an undergraduate learning how to build Python services and evaluate machine 
 
 | Source | What to try | Live demo |
 | --- | --- | --- |
-| [FlowPilot](https://github.com/jusyind-afk/flowpilot) | Change a ticket from urgent to routine. Inspect the branch skipped by the mock workflow. | [Run a workflow ↗](https://jusyind-afk.github.io/flowpilot/) |
-| [RAGForge](https://github.com/jusyind-afk/ragforge) | Change the BM25 weight and watch two documents swap positions. | [Compare rankings ↗](https://jusyind-afk.github.io/ragforge/) |
+| [FlowPilot](https://github.com/jusyind-afk/flowpilot) | Run Knowledge search, inspect the source lines and compare saved revisions. | [Run a workflow ↗](https://jusyind-afk.github.io/flowpilot/) |
+| [RAGForge](https://github.com/jusyind-afk/ragforge) | Follow a citation to its source or change the BM25 weight. | [Ask a document](https://jusyind-afk.github.io/ragforge/knowledge.html) · [Rankings](https://jusyind-afk.github.io/ragforge/) |
+| [DataForge](https://github.com/jusyind-afk/dataforge) | Hold out entire subjects instead of visits. Does the random forest still work? | [Compare runs ↗](https://jusyind-afk.github.io/dataforge/) |
 | [TraceDock](https://github.com/jusyind-afk/tracedock) | Inspect a slow model request and compare token use with cost. The public demo uses sample data. | [Explore traces ↗](https://jusyind-afk.github.io/tracedock/) |
 | [NeuralLab](https://github.com/jusyind-afk/neural-lab) | Change the learning rate and watch a classifier redraw its decision boundary. | [Train a network ↗](https://jusyind-afk.github.io/neural-lab/) |
 | [RepoCanvas](https://github.com/jusyind-afk/repo-canvas) | Turn a repository description into a shareable SVG or PNG. | [Make a card ↗](https://jusyind-afk.github.io/repo-canvas/) |

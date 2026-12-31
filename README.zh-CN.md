@@ -8,8 +8,9 @@
 
 | 源码 | 试一试 | 演示 |
 | --- | --- | --- |
-| [FlowPilot](https://github.com/jusyind-afk/flowpilot) | 把紧急工单改成普通请求，检查模拟工作流跳过了哪条分支。 | [运行工作流 ↗](https://jusyind-afk.github.io/flowpilot/) |
-| [RAGForge](https://github.com/jusyind-afk/ragforge) | 调节 BM25 的权重，观察两篇文档如何交换排名。 | [比较排名 ↗](https://jusyind-afk.github.io/ragforge/) |
+| [FlowPilot](https://github.com/jusyind-afk/flowpilot) | 运行知识检索，检查引用行号，比较已保存的工作流版本。 | [运行工作流 ↗](https://jusyind-afk.github.io/flowpilot/) |
+| [RAGForge](https://github.com/jusyind-afk/ragforge) | 从答案跳到原文，或调整 BM25 权重比较排名。 | [问文档](https://jusyind-afk.github.io/ragforge/knowledge.html) · [比较排名](https://jusyind-afk.github.io/ragforge/) |
+| [DataForge](https://github.com/jusyind-afk/dataforge) | 从按记录随机划分改为按人划分，随机森林还能拿高分吗？ | [比较实验 ↗](https://jusyind-afk.github.io/dataforge/) |
 | [TraceDock](https://github.com/jusyind-afk/tracedock) | 找出慢请求，比较模型的词元消耗与费用。公开演示使用样例数据。 | [查看看板 ↗](https://jusyind-afk.github.io/tracedock/) |
 | [NeuralLab](https://github.com/jusyind-afk/neural-lab) | 调整学习率，观察分类器的决策边界如何变化。 | [训练网络 ↗](https://jusyind-afk.github.io/neural-lab/) |
 | [RepoCanvas](https://github.com/jusyind-afk/repo-canvas) | 把仓库简介制作成 SVG 或 PNG 分享图。 | [制作卡片 ↗](https://jusyind-afk.github.io/repo-canvas/) |
