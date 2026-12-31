@@ -2,12 +2,14 @@
 
 I'm an undergraduate learning how to build Python services and evaluate machine learning systems. I like experiments where you can change **one assumption** and see what breaks.
 
-[Explore the portfolio](https://jusyind-afk.github.io/) · [简体中文](https://github.com/jusyind-afk/jusyind-afk/blob/main/README.zh-CN.md)
+[Explore the portfolio](https://jusyind-afk.github.io/) · [Field notes](https://jusyind-afk.github.io/blog/) · [简体中文](https://github.com/jusyind-afk/jusyind-afk/blob/main/README.zh-CN.md)
 
 ### Try it in the browser
 
 | Source | What to try | Live demo |
 | --- | --- | --- |
+| [FlowPilot](https://github.com/jusyind-afk/flowpilot) | Change a ticket from urgent to routine. Inspect the branch skipped by the mock workflow. | [Run a workflow ↗](https://jusyind-afk.github.io/flowpilot/) |
+| [RAGForge](https://github.com/jusyind-afk/ragforge) | Change the BM25 weight and watch two documents swap positions. | [Compare rankings ↗](https://jusyind-afk.github.io/ragforge/) |
 | [TraceDock](https://github.com/jusyind-afk/tracedock) | Inspect a slow model request and compare token use with cost. The public demo uses sample data. | [Explore traces ↗](https://jusyind-afk.github.io/tracedock/) |
 | [NeuralLab](https://github.com/jusyind-afk/neural-lab) | Change the learning rate and watch a classifier redraw its decision boundary. | [Train a network ↗](https://jusyind-afk.github.io/neural-lab/) |
 | [RepoCanvas](https://github.com/jusyind-afk/repo-canvas) | Turn a repository description into a shareable SVG or PNG. | [Make a card ↗](https://jusyind-afk.github.io/repo-canvas/) |
