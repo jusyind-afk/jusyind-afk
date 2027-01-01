@@ -11,6 +11,7 @@ for file in ('README.md', 'README.zh-CN.md'):
         assert link.startswith('https://') or Path(link).is_file(), link
     demos = ('flowpilot','ragforge','dataforge','tracedock','neural-lab','repo-canvas')
     assert 'https://jusyind-afk.github.io/ragforge/knowledge.html' in links
+    assert 'https://jusyind-afk.github.io/ragforge/evaluation.html' in links
     assert any(link.startswith('https://jusyind-afk.github.io/blog/') for link in links)
     for name in (*demos,'splitprobe','leasequeue','ragcheck-local'):
         url = f'https://github.com/jusyind-afk/{name}'
